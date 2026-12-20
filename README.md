@@ -1,6 +1,7 @@
 # 7015-University-ML-based-on-SLAKE-Med-VQA-dataset
 
 Please Download SLAKE dataset : https://www.med-vqa.com/slake/#gt-Download
+The project is half-AI, please justify this.
 
 
 # Med-VQA (SLAKE) — BLIP Fine-tuning (Colab)
