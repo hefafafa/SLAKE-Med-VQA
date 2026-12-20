@@ -1,4 +1,4 @@
-# 7015-University-ML-based-on-SLAKE-Med-VQA-dataset
+# SLAKE-Med-VQA
 
 Please Download SLAKE dataset : https://www.med-vqa.com/slake/#gt-Download
 The project is half-AI, please justify this.
